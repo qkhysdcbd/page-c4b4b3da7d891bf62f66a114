@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-94ffefe41c.lykks.cn/sitemap.xml
